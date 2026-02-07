@@ -1,0 +1,7 @@
+node_modules/
+.env
+.DS_Store
+*.log
+dist/
+build/
+mongodb+srv://sachinbind9891_db_user:LojgtltU9g4NG1XP@cluster0.knbsicq.mongodb.net/

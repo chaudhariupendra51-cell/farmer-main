@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dir:*)",
+      "Bash(del \"d:\\\\Radha Technology\\\\farmer\\\\frontend\\\\src\\\\pages\\\\farmer\\\\ViewAdvisories.jsx\")",
+      "Bash(npm install)"
+    ]
+  }
+}
